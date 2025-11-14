@@ -1,4 +1,7 @@
 */*.csv
+*.xlsx
+*.csv
+*.DS_Store
 **/.ipynb_checkpoints
 Misc/
 
